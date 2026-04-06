@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nomadic Dragons - FTC Team 25528
+
+Welcome to the official website of Nomadic Dragons, FTC Team 25528 from Haileybury Astana, Kazakhstan. We're a team of 14 students and 3 mentors building robots, AI tools, and open-source platforms while competing at the highest level of FIRST Tech Challenge.
+
+## About Us
+
+We qualified for the FIRST World Championship in Houston, Texas (2026). Our team is split into two divisions:
+
+- **Inspire Division**: Handles outreach, documentation, community projects, and team culture
+- **Tech Division**: Builds the robot, writes code, and handles engineering challenges
+
+We believe in innovation beyond the field - from computer vision auto judges to plastic recycling stations, we build solutions that matter.
+
+## Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Styling**: Tailwind CSS with custom design system
+- **Animations**: Framer Motion
+- **Deployment**: Vercel
+- **Fonts**: Geist (optimized by Next.js)
 
 ## Getting Started
 
-First, run the development server:
+1. Clone the repository:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+   ```bash
+   git clone https://github.com/your-username/nomadic-dragons-website.git
+   cd nomadic-dragons-website
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   # or
+   yarn install
+   # or
+   pnpm install
+   ```
+
+3. Run the development server:
+
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   pnpm dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Project Structure
+
+```
+src/
+├── app/                 # Next.js app router pages
+│   ├── about/          # About page
+│   ├── members/        # Team members page
+│   ├── projects/       # Projects showcase
+│   ├── globals.css     # Global styles
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Homepage
+├── components/         # Reusable UI components
+├── data/              # Static data (members, projects)
+└── public/            # Static assets (images, logos)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Contributing
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+We welcome contributions! If you'd like to help improve our website:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
 
-## Learn More
+## Connect With Us
 
-To learn more about Next.js, take a look at the following resources:
+- **Instagram**: [@nomadic_dragons_ftc](https://instagram.com/nomadic_dragons_ftc)
+- **FTC Inspire**: [ftcinspire.org](https://ftcinspire.org)
+- **FLL Scout**: [fllscout.org](https://fllscout.org)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is open source and available under the [MIT License](LICENSE).
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ❤️ by Nomadic Dragons FTC Team 25528

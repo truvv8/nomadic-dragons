@@ -96,14 +96,15 @@ export default function MembersPage() {
 
               <Stagger className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-6">
                 {divisionMembers.map((member) => (
-                  <StaggerItem key={`${member.name}-${member.role}`}>
-                    <div className="glow-card shine-hover p-8 flex gap-6 min-h-[240px]">
+                  <StaggerItem key={`${member.name}-${member.role}`} className="h-full">
+                    <div className="glow-card shine-hover p-8 flex gap-6 h-full">
                       <div className="w-24 h-24 rounded-full bg-surface border-2 border-border flex items-center justify-center flex-shrink-0 overflow-hidden">
                         {member.photo ? (
                           <img
                             src={member.photo}
                             alt={member.name}
                             className="w-full h-full object-cover"
+                            style={{ objectPosition: member.photoPosition || "center" }}
                           />
                         ) : (
                           <span className="text-2xl">{divisionIcons[division]}</span>

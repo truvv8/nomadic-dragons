@@ -15,7 +15,7 @@ import { projects } from "@/data/projects";
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: 20, label: "Team Members", suffix: "" },
+  { value: 17, label: "Team Members", suffix: "" },
   { value: 6, label: "Projects Built", suffix: "" },
   { value: 3, label: "Mentors", suffix: "" },
   { value: 1, label: "Worlds Qualification", suffix: "x" },
@@ -242,19 +242,25 @@ export default function Home() {
                     </p>
                   </div>
                 </div>
-                <div className="aspect-[4/5] rounded-3xl bg-surface border border-border overflow-hidden relative">
+                <div className="aspect-[4/5] rounded-3xl bg-surface border border-border overflow-hidden relative group">
                   <Image
-                    src="/aura.jpeg"
-                    alt="FIRST Championship Houston aura"
+                    src="/2026-first-championship.jpg"
+                    alt="FIRST Championship Houston"
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    style={{ filter: "saturate(1.05) contrast(1.02)" }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-dark-bg/90 via-dark-bg/30 to-transparent" />
+                  <div
+                    className="absolute inset-0 mix-blend-overlay opacity-60 pointer-events-none"
+                    style={{
+                      background:
+                        "radial-gradient(ellipse at 30% 20%, rgba(34,197,94,0.35) 0%, transparent 60%), radial-gradient(ellipse at 70% 80%, rgba(16,185,129,0.25) 0%, transparent 65%)",
+                    }}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-dark-bg/40 to-transparent" />
+                  <div className="absolute inset-0 ring-1 ring-inset ring-dragon-green/10 rounded-3xl pointer-events-none" />
                   <div className="absolute bottom-6 left-6 right-6">
                     <p className="font-heading text-lg font-semibold">
-                      FIRST Championship
-                    </p>
-                    <p className="text-text-muted-lg font-semibold">
                       FIRST Championship
                     </p>
                     <p className="text-text-muted text-sm mt-1">

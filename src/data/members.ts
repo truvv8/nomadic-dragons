@@ -6,6 +6,7 @@ export interface Member {
   division: Division;
   bio: string;
   photo?: string;
+  photoPosition?: string;
 }
 
 export const members: Member[] = [
@@ -56,9 +57,9 @@ export const members: Member[] = [
   },
   {
     name: "Malika",
-    role: "Portfolio Writer",
+    role: "Fundraising Manager",
     division: "inspire",
-    bio: "Writes our season so judges and fans understand the build.",
+    bio: "Finds the money and support we need to keep building.",
     photo: "/malika.jpeg",
   },
   {
@@ -77,10 +78,18 @@ export const members: Member[] = [
   },
   {
     name: "Nuri",
-    role: "Fundraising Manager",
+    role: "Portfolio Writer",
     division: "inspire",
-    bio: "Finds the money and support we need to keep building.",
+    bio: "Writes our season so judges and fans understand the build.",
     photo: "/nuri.jpg",
+  },
+  {
+    name: "Alua",
+    role: "SMM Manager",
+    division: "inspire",
+    bio: "Runs our social media and tells the team's story online.",
+    photo: "/Alua.jpeg",
+    photoPosition: "center 20%",
   },
 
   // ── TECH DIVISION ──
@@ -92,10 +101,10 @@ export const members: Member[] = [
     photo: "/madiyar.jpeg",
   },
   {
-    name: "Iliyas",
-    role: "Engineer",
+    name: "Ilyas",
+    role: "Lead Coder",
     division: "tech",
-    bio: "Designs parts that fit, move, and survive the match.",
+    bio: "Leads the software team, architects the codebase, owns match-day autonomy, and ships code that wins.",
     photo: "/iliyas.jpeg",
   },
   {

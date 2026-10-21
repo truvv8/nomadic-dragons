@@ -1,90 +1,78 @@
-# Nomadic Dragons - FTC Team 25528
+# Nomadic Dragons — FTC Team 25528
 
-Welcome to the official website of Nomadic Dragons, FTC Team 25528 from Haileybury Astana, Kazakhstan. We're a team of 14 students and 3 mentors building robots, AI tools, and open-source platforms while competing at the highest level of FIRST Tech Challenge.
+Official website of **Nomadic Dragons**, a FIRST Tech Challenge team from Haileybury Astana, Kazakhstan. The site presents the team, its members, and the robotics, AI, and community projects we build on and off the field.
 
-## About Us
+> 🏆 Qualified for the **FIRST Championship 2026** in Houston, Texas.
 
-We qualified for the FIRST World Championship in Houston, Texas (2026). Our team is split into two divisions:
+## Features
 
-- **Inspire Division**: Handles outreach, documentation, community projects, and team culture
-- **Tech Division**: Builds the robot, writes code, and handles engineering challenges
-
-We believe in innovation beyond the field - from computer vision auto judges to plastic recycling stations, we build solutions that matter.
+- **Home** — team overview, key stats, championship highlight, featured projects
+- **About** — team story and the two divisions (Inspire and Tech)
+- **Members** — students and mentors grouped by division, with roles and bios
+- **Projects** — showcase of team-built tools and initiatives
+- Scroll-triggered animations, 3D tilt cards, and cursor-glow effects
+- Fully responsive layout with a custom dark design system
 
 ## Tech Stack
 
-- **Framework**: Next.js 15 with App Router
-- **Styling**: Tailwind CSS with custom design system
-- **Animations**: Framer Motion
-- **Deployment**: Vercel
-- **Fonts**: Geist (optimized by Next.js)
+| Area        | Technology                          |
+| ----------- | ----------------------------------- |
+| Framework   | [Next.js 16](https://nextjs.org) (App Router) |
+| UI          | React 19, TypeScript                |
+| Styling     | Tailwind CSS 4                      |
+| Animation   | Framer Motion                       |
+| Deployment  | Vercel                              |
 
 ## Getting Started
 
-1. Clone the repository:
+Requirements: Node.js 20+ and npm.
 
-   ```bash
-   git clone https://github.com/your-username/nomadic-dragons-website.git
-   cd nomadic-dragons-website
-   ```
+```bash
+git clone https://github.com/truvv8/nomadic-dragons.git
+cd nomadic-dragons
+npm install
+npm run dev
+```
 
-2. Install dependencies:
+Then open [http://localhost:3000](http://localhost:3000).
 
-   ```bash
-   npm install
-   # or
-   yarn install
-   # or
-   pnpm install
-   ```
-
-3. Run the development server:
-
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   # or
-   pnpm dev
-   ```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+| Command         | Description                    |
+| --------------- | ------------------------------ |
+| `npm run dev`   | Start the development server   |
+| `npm run build` | Create a production build      |
+| `npm start`     | Serve the production build     |
+| `npm run lint`  | Run ESLint                     |
 
 ## Project Structure
 
 ```
 src/
-├── app/                 # Next.js app router pages
-│   ├── about/          # About page
-│   ├── members/        # Team members page
-│   ├── projects/       # Projects showcase
-│   ├── globals.css     # Global styles
-│   ├── layout.tsx      # Root layout
-│   └── page.tsx        # Homepage
-├── components/         # Reusable UI components
-├── data/              # Static data (members, projects)
-└── public/            # Static assets (images, logos)
+├── app/
+│   ├── page.tsx          # Home page
+│   ├── about/            # About page
+│   ├── members/          # Team members page
+│   ├── projects/         # Projects showcase
+│   ├── layout.tsx        # Root layout, fonts, metadata
+│   └── globals.css       # Design tokens and global styles
+├── components/           # Navbar, Footer, cards, motion primitives
+└── data/
+    ├── members.ts        # Team roster
+    └── projects.ts       # Project descriptions
+public/                   # Photos, logos, and other static assets
 ```
 
-## Contributing
+Team members and projects are stored as typed data in `src/data/`, so content can be updated without touching page components.
 
-We welcome contributions! If you'd like to help improve our website:
+## Links
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
+- Instagram: [@nomadic_dragons_ftc](https://instagram.com/nomadic_dragons_ftc)
+- FTC Inspire: [ftcinspire.org](https://ftcinspire.org)
+- FLL Scout: [fllscout.org](https://fllscout.org)
 
-## Connect With Us
+## Author
 
-- **Instagram**: [@nomadic_dragons_ftc](https://instagram.com/nomadic_dragons_ftc)
-- **FTC Inspire**: [ftcinspire.org](https://ftcinspire.org)
-- **FLL Scout**: [fllscout.org](https://fllscout.org)
+Developed by **Tair Uashev** ([@truvv8](https://github.com/truvv8)) for Nomadic Dragons FTC Team 25528.
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-Built with ❤️ by Nomadic Dragons FTC Team 25528
+Released under the [MIT License](LICENSE).
